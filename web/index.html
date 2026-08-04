@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>codegraph</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <aside id="panel">
+      <header>
+        <h1>Codebase Memory</h1>
+        <div id="meta">loading…</div>
+      </header>
+
+      <section>
+        <h2>Nodes <button class="link" data-all="node">All</button><button class="link" data-none="node">None</button></h2>
+        <div id="node-filters" class="chips"></div>
+      </section>
+
+      <section>
+        <h2>Edges <button class="link" data-all="edge">All</button><button class="link" data-none="edge">None</button></h2>
+        <div id="edge-filters" class="chips"></div>
+      </section>
+
+      <section>
+        <label class="toggle"><input type="checkbox" id="show-labels" /> Show labels</label>
+      </section>
+
+      <section>
+        <input id="search" type="search" placeholder="Search…" autocomplete="off" />
+        <div id="results"></div>
+      </section>
+
+      <section id="detail"></section>
+    </aside>
+
+    <main>
+      <div id="topbar">
+        <span id="counts"></span>
+        <span id="layout-status"></span>
+        <button id="relayout">Relayout</button>
+      </div>
+      <div id="graph"></div>
+      <div id="hint">Scroll to zoom · drag to pan · click a node for its neighbours · Esc to clear</div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
